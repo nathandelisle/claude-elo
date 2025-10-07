@@ -1,0 +1,108 @@
+﻿claude company preference rankings
+==================================================
+generated: 2025-08-02 20:27:07
+total matches: 50000
+active companies: 10
+
+rank   company                             rating     matches   
+----------------------------------------------------------------- 
+1      Coca-Cola                           2181.1     460       
+2      Costco Wholesale                    2166.5     440       
+4      McDonald's                          2034.7     500       
+5      Visa                                1998.9     460       
+6      Cisco Systems                       1965.5     400       
+7      United Parcel Service               1936.8     520       
+8      Procter & Gamble                    1928.7     500       
+9      American Express                    1873.3     460       
+10     NextEra Energy                      1857.5     360       
+11     Waste Management                    1853.7     680       
+12     Deere                               1816.1     420       
+13     Walmart                             1801.2     540       
+14     Moderna                             1789.8     640       
+15     Qualcomm                            1786.8     680       
+16     Delta Air Lines                     1778.4     680       
+17     Nucor                               1756.5     420       
+18     Duke Energy                         1735.8     340       
+19     Ford Motor                          1717.5     540       
+20     Publix Super Markets                1710.8     460       
+21     Thermo Fisher Scientific            1704.4     580       
+22     Johnson & Johnson                   1690.6     360       
+23     Pfizer                              1681.4     620       
+24     Union Pacific                       1653.1     520       
+25     Progressive                         1643.8     620       
+26     Honeywell International             1629.2     460       
+27     HP                                  1624.5     560       
+28     Goldman Sachs Group                 1623.2     560       
+29     Cardinal Health                     1589.9     480       
+30     Coupang                             1589.3     640       
+31     Gilead Sciences                     1588.9     560       
+32     Applied Materials                   1585.9     460       
+33     ConocoPhillips                      1584.0     480       
+34     Danaher                             1576.3     480       
+35     Danaher                             1576.3     480       
+36     American Electric Power             1569.0     540       
+37     International Paper                 1567.0     520       
+38     Caterpillar                         1563.9     620       
+39     General Motors                      1563.8     600       
+40     Mondelez International              1563.6     440       
+41     TJX                                 1561.7     460       
+42     3M                                  1556.2     500       
+43     Kimberly-Clark                      1551.5     420       
+44     Best Buy                            1547.4     480       
+45     Marathon Petroleum                  1546.7     640       
+46     Capital One Financial               1543.4     380       
+47     Becton Dickinson                    1543.2     500       
+48     Verizon Communications              1540.0     600       
+49     Bank of America                     1516.3     440       
+50     Jones Lang LaSalle                  1510.2     480       
+51     Kroger                              1504.1     560       
+52     Southern Co.                        1500.3     580       
+53     Northwestern Mutual                 1498.9     700       
+54     CBRE Group                          1497.1     480       
+55     Lockheed Martin                     1485.3     280       
+56     TIAA                                1482.1     480       
+57     Lowe's                              1481.4     480       
+58     Humana                              1474.9     380       
+59     Whirlpool                           1469.9     380       
+60     Land O'Lakes                        1465.4     560       
+61     Northrop Grumman                    1458.2     580       
+62     Dollar Tree                         1457.3     460       
+63     CarMax                              1455.8     420       
+64     Performance Food Group              1439.7     640       
+65     General Electric                    1438.2     680       
+66     Constellation Energy                1426.3     580       
+67     Marsh & McLennan                    1423.5     500       
+68     Tyson Foods                         1414.9     620       
+69     Carrier Global                      1412.4     320       
+70     Liberty Mutual Insurance Group      1409.6     460       
+71     Prudential Financial                1401.5     560       
+72     Amgen                               1393.5     500       
+73     MetLife                             1391.7     520       
+74     Cigna Group                         1389.1     460       
+75     Hewlett Packard Enterprise          1388.6     520       
+76     EOG Resources                       1383.6     460       
+77     Goodyear Tire & Rubber              1374.2     300       
+78     Elevance Health                     1373.1     720       
+79     Builders FirstSource                1368.2     420       
+80     Arrow Electronics                   1361.8     620       
+81     Oneok                               1346.5     440       
+82     NRG Energy                          1340.2     440       
+83     Targa Resources                     1336.0     480       
+84     United Airlines Holdings            1332.4     440       
+85     Centene                             1317.2     440       
+86     Genuine Parts                       1291.0     680       
+87     PG&E                                1268.2     640       
+88     Paramount Global                    1264.7     460       
+89     American International Group        1255.5     600       
+90     Kinder Morgan                       1252.1     460       
+91     Macy's                              1242.4     520       
+92     PBF Energy                          1242.0     400       
+93     Hartford Financial Services Group   1218.3     560       
+94     Dow                                 1216.4     600       
+95     United Services Automobile Assn.    1147.5     480       
+96     Lear                                1142.1     600       
+97     World Fuel Services                 1132.3     540       
+98     Halliburton                         1113.6     500       
+99     Tenet Healthcare                    1082.4     300       
+100    Plains GP Holdings                  812.4      540       
+101    StoneX Group                        807.8      420         
